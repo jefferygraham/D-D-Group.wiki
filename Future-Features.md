@@ -4,9 +4,9 @@ __Encounters__
 
 __Characters__
 * More specifics such as
-* Spells
-* Leveling
-* Class features
+  * Spells
+  * Leveling
+  * Class features
 
 __Campaign__
 * Ability to add NPCs
