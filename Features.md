@@ -11,6 +11,6 @@ DM:
 * Remove players from a campaign
 * Create/delete an encounter
 * Add a campaign note
- * Delete any note in the campaign
+  * Delete any note in the campaign
 * Add characters to an encounter
 
