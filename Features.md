@@ -1,4 +1,4 @@
-Player:
+__Player:__
 * Create a character
 * Join a campaign with a character
   * Add campaign notes 
@@ -6,7 +6,7 @@ Player:
 * Leave a campaign
 * View an encounter
 
-DM:
+__DM:__
 * Create/delete a campaign
 * Remove players from a campaign
 * Create/delete an encounter
