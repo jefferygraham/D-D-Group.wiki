@@ -5,3 +5,12 @@ Player:
 * Delete your own note
 * Leave a campaign
 * View an encounter
+
+DM:
+* Create/delete a campaign
+* Remove players from a campaign
+* Create/delete an encounter
+* Add a campaign note
+ * Delete any note in the campaign
+* Add characters to an encounter
+
