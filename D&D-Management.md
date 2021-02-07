@@ -4,5 +4,7 @@ This project is a D&D management system designed to be one stop for campaign nee
 Table of Contents:
 
 [Technologies and Additional Tools](https://github.com/jefferygraham/D-D-Group/wiki/Technologies-and-Additional-Tools)
-[Technologies and Additional Tools](https://github.com/jefferygraham/D-D-Group/wiki/Technologies-and-Additional-Tools)
+
+[Features](https://github.com/jefferygraham/D-D-Group/wiki/Features)
+
 [Technologies and Additional Tools](https://github.com/jefferygraham/D-D-Group/wiki/Technologies-and-Additional-Tools)
